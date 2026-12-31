@@ -15,7 +15,7 @@ overrides:
   "@octokit/request-error": ^5.1.1
   tmp: ^0.2.4
   glob: ^11.1.0
-  js-yaml: ^4.3.0
+  js-yaml: ^4.3.3
   lodash: ^4.17.24
   minimatch: ^10.2.3
   flatted: ^3.4.2
